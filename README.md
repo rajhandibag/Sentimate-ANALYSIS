@@ -47,9 +47,7 @@ The goal of this project is to automatically determine whether a movie review ex
   * Negative
 
 Dataset Link:
-https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews
-
----
+(https://www.kaggle.com/datasets/yasserh/imdb-movie-ratings-sentiment-analysis)
 
 ## 🚀 Project Workflow
 
