@@ -1,0 +1,6 @@
+Dataset Used:
+IMDB Movie Reviews Dataset
+
+
+Download from:
+https://www.kaggle.com/datasets/yasserh/imdb-movie-ratings-sentiment-analysis
